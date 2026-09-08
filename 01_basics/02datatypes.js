@@ -1,6 +1,6 @@
 // Datatypes in JS
 
-let name = "Samyak"
+let name = "ABC"
 let isLoggedIn = false
 let arr = []
 
@@ -24,6 +24,6 @@ console.log(arr.length)
 
 // object
 
-console.log(typeof "samyak");
+console.log(typeof "ABC");
 console.log(typeof null); //object
 console.log(typeof undefined); //undefined
